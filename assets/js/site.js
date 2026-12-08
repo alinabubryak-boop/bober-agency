@@ -37,7 +37,7 @@
     if (!open && y > (hero ? hero.offsetHeight * 0.8 : 400) && y > lastY + 2) hdr.classList.add("is-hidden");
     else if (y < lastY - 2 || y < 80) hdr.classList.remove("is-hidden");
     lastY = y;
-    if (!reduce && stage && y < innerHeight * 1.2) stage.style.transform = `translate3d(0, ${y * 0.12}px, 0)`;
+    if (!reduce && fine && stage && innerWidth > 960 && y < innerHeight * 1.2) stage.style.transform = `translate3d(0, ${y * -0.06}px, 0)`;
     ticking = false;
   };
   addEventListener("scroll", () => { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
