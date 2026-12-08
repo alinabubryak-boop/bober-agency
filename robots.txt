@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://alinabubryak-boop.github.io/bober-agency/sitemap.xml

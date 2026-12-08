@@ -244,7 +244,7 @@ button { font: inherit; color: inherit; }
 .wcase__meta b { font: 600 20px/1.15 var(--f-d); letter-spacing: -.02em; }
 .wcase__meta span { color: var(--mute-l); font-size: 15px; }
 .wcase__meta em { font-style: normal; font-weight: 600; color: var(--lime); margin-top: 2px; }
-.plate__foot { margin-top: clamp(40px, 5vw, 64px); }
+.plate__foot { margin-top: clamp(40px, 5vw, 64px); display: flex; flex-wrap: wrap; gap: 12px; }
 
 /* ---------- CTA ---------- */
 .cta { position: relative; overflow: hidden; background: var(--ink); color: var(--paper); text-align: center; padding-top: clamp(96px, 11vw, 170px); }
