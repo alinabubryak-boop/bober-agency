@@ -2,9 +2,14 @@
 :root {
   --lime: #C6F000; --ink: #0E0E0C; --ink-2: #181816; --paper: #F2F0EA; --mute: #55544E; --mute-l: #9A988F;
   --line: rgba(14,14,12,.14); --line-l: rgba(242,240,234,.14);
-  --f-d: "Unbounded", "Arial Black", system-ui, sans-serif; --f-t: "Onest", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --f-d: "Unbounded", "Unbounded FB", "Arial Black", system-ui, sans-serif; --f-t: "Onest", system-ui, -apple-system, "Segoe UI", sans-serif;
   --pad: clamp(20px, 4.5vw, 72px); --r: clamp(20px, 2vw, 30px); --ease: cubic-bezier(.2,.7,.1,1);
 }
+/* Metric-matched fallbacks: the headline keeps its line breaks while Unbounded loads (no layout shift) */
+@font-face { font-family: "Unbounded FB"; font-weight: 600 900; src: local("Arial Black"), local("Arial-Black"); size-adjust: 114.2%; unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2190-21FF; }
+@font-face { font-family: "Unbounded FB"; font-weight: 600 900; src: local("Arial Black"), local("Arial-Black"); size-adjust: 113%; unicode-range: U+0400-04FF, U+02BC; }
+@font-face { font-family: "Unbounded FB"; font-weight: 100 500; src: local("Arial"), local("ArialMT"), local("Helvetica"); size-adjust: 131.2%; unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2190-21FF; }
+@font-face { font-family: "Unbounded FB"; font-weight: 100 500; src: local("Arial"), local("ArialMT"), local("Helvetica"); size-adjust: 128.1%; unicode-range: U+0400-04FF, U+02BC; }
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 84px; background: var(--ink); }
 body { margin: 0; background: var(--ink); color: var(--paper); font: 400 17px/1.6 var(--f-t); -webkit-font-smoothing: antialiased; overflow-x: hidden; }
