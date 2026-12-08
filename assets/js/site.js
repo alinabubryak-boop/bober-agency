@@ -25,7 +25,7 @@
 
   /* Header + subtle parallax */
   const hdr = document.querySelector(".hdr");
-  const hero = document.querySelector(".hero");
+  const hero = document.querySelector(".hero, .bhero");
   const stage = document.querySelector(".hero__stage");
   const burger = document.querySelector(".burger");
   const mnav = document.getElementById("mnav");
@@ -34,7 +34,7 @@
     const y = scrollY;
     hdr.classList.toggle("is-solid", y > 40);
     const open = burger.getAttribute("aria-expanded") === "true";
-    if (!open && y > hero.offsetHeight * 0.8 && y > lastY + 2) hdr.classList.add("is-hidden");
+    if (!open && y > (hero ? hero.offsetHeight * 0.8 : 400) && y > lastY + 2) hdr.classList.add("is-hidden");
     else if (y < lastY - 2 || y < 80) hdr.classList.remove("is-hidden");
     lastY = y;
     if (!reduce && stage && y < innerHeight * 1.2) stage.style.transform = `translate3d(0, ${y * 0.12}px, 0)`;
@@ -57,12 +57,12 @@
   /* The screaming beaver */
   const scream = document.querySelector(".scream");
   const yell = () => {
-    if (reduce) return;
+    if (reduce || !scream) return;
     scream.classList.remove("is-yell");
     void scream.offsetWidth;
     scream.classList.add("is-yell");
   };
-  scream.addEventListener("click", yell);
+  if (scream) scream.addEventListener("click", yell);
   if (!reduce) setTimeout(yell, 1700);
 
   /* Magnetic large buttons (mouse only) */
