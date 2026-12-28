@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Case: TERRA — a tile maker’s website that works like a showroom — Bober.agency</title>
+  <meta name="description" content="What we built for TERRA, a maker of tiled stoves and fireplaces: a 3D stove designer with AR, a 211-item catalogue with filters, request list, trade and HoReCa sections, in three languages.">
+  <meta name="theme-color" content="#0E0E0C">
+  <link rel="icon" type="image/png" href="../../assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+  <link rel="canonical" href="https://alinabubryak-boop.github.io/bober-agency/sites/terra/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Bober.agency">
+  <meta property="og:title" content="Case: TERRA — a 3D stove designer, a 211-item catalogue, three languages">
+  <meta property="og:description" content="What exactly we built for a premium tile and fireplace maker. Live site: kaminyterra.com.ua/en">
+  <meta property="og:image" content="https://alinabubryak-boop.github.io/bober-agency/assets/img/cases/en/terra/designer.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Unbounded:wght@300;600;800&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="../../assets/img/cases/en/terra/designer.webp" fetchpriority="high">
+  <link rel="stylesheet" href="../../assets/css/sites.css">
+  <style>
+    .c-hero { padding: clamp(130px, 14vw, 190px) 0 clamp(50px, 6vw, 80px); }
+    .c-hero .h1 { font: 800 clamp(36px, 5.6vw, 86px)/1 var(--f-d); letter-spacing: -.035em; max-width: 14em; text-wrap: balance; margin: 22px 0 26px; }
+    .c-hero .lead { max-width: 40em; }
+    .c-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
+    .c-shot { border-radius: 16px; overflow: hidden; border: 1px solid var(--line-l); box-shadow: 0 40px 80px -30px rgba(0,0,0,.8); background: #1E1E1B; }
+    .paper .c-shot { border-color: var(--line); box-shadow: 0 30px 60px -30px rgba(14,14,12,.35); }
+    .c-bar { display: flex; gap: 6px; padding: 10px 14px; background: #2A2A26; }
+    .c-bar i { width: 9px; height: 9px; border-radius: 50%; background: #55544E; }
+    .c-bar span { margin-left: 10px; font-size: 12px; color: #B9B7AE; }
+    .c-lead-shot { margin-top: clamp(40px, 5vw, 64px); display: grid; grid-template-columns: 1fr 230px; gap: 24px; align-items: end; }
+    .c-lead-shot .c-shot--m { border-radius: 26px; }
+    .c-block { display: grid; grid-template-columns: 5fr 7fr; gap: clamp(28px, 5vw, 80px); align-items: center; padding: clamp(40px, 6vw, 80px) 0; border-top: 1px solid var(--line); }
+    .c-block:first-of-type { border-top: 0; }
+    .c-block--flip .c-txt { order: 2; }
+    .c-num { font: 500 12px/1 var(--f-t); letter-spacing: .16em; text-transform: uppercase; color: var(--mute); }
+    .c-block h3 { font: 600 clamp(24px, 2.4vw, 36px)/1.1 var(--f-d); letter-spacing: -.02em; margin: 14px 0 16px; }
+    .c-block p { color: #3A3934; }
+    .c-block ul { margin-top: 16px; display: grid; gap: 8px; }
+    .c-block li { padding-left: 22px; position: relative; color: #3A3934; font-size: 16px; }
+    .c-block li::before { content: ""; position: absolute; left: 0; top: .62em; width: 10px; height: 2px; background: var(--ink); }
+    .c-more { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line-l); border: 1px solid var(--line-l); border-radius: 18px; overflow: hidden; margin-top: 40px; }
+    .c-more li { background: var(--ink); padding: 28px 26px 32px; }
+    .c-more b { display: block; font: 600 18px/1.25 var(--f-d); margin-bottom: 10px; }
+    .c-more p { font-size: 15px; color: #BDBBB3; }
+    .c-note { margin-top: 26px; font-size: 14px; color: var(--mute-l); }
+    @media (max-width: 860px) {
+      .c-lead-shot { grid-template-columns: 1fr; }
+      .c-lead-shot .c-shot--m { display: none; }
+      .c-block { grid-template-columns: 1fr; }
+      .c-block--flip .c-txt { order: 0; }
+      .c-more { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="hdr">
+    <div class="wrap hdr__in">
+      <a class="brand" href="../../" aria-label="Bober.agency home">
+        <img src="../../assets/img/mark-96.png" width="40" height="40" alt="">
+        <span>Bober<span>.agency</span></span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="#built">What we built</a>
+        <a href="../#work">Other work</a>
+      </nav>
+      <a class="btn btn--lime" href="#talk">Talk about your site</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="c-hero" aria-labelledby="hero-title">
+      <div class="wrap">
+        <p class="eyebrow">Case study · TERRA · tiled stoves &amp; fireplaces · Chernivtsi, Ukraine</p>
+        <h1 class="h1" id="hero-title">A tile maker’s website that <span class="lime-t">works like a showroom</span></h1>
+        <p class="lead">TERRA makes ceramic tiles and builds stoves and fireplaces for homes, hotels and restaurants. A stove is hard to picture from a photo of one tile, so we built a site where they assemble their own stove in 3D, see it in their room, and send a ready request.</p>
+        <div class="c-ctas">
+          <a class="btn btn--lime btn--lg" href="https://www.kaminyterra.com.ua/en" target="_blank" rel="noopener">Open the live site (English) <span aria-hidden="true">↗</span></a>
+          <a class="btn btn--ghost btn--lg" href="https://www.kaminyterra.com.ua/en/primirka" target="_blank" rel="noopener">Try the 3D stove designer</a>
+        </div>
+
+        <ul class="facts" aria-label="Project in numbers">
+          <li><b>211</b><span>tile items in the catalogue</span></li>
+          <li><b>15</b><span>collections, each with its own page</span></li>
+          <li><b>3</b><span>languages: English, Ukrainian, Romanian</span></li>
+          <li><b>22</b><span>stove &amp; fireplace projects in the gallery</span></li>
+        </ul>
+
+        <div class="c-lead-shot">
+          <figure class="c-shot"><div class="c-bar"><i></i><i></i><i></i><span>kaminyterra.com.ua/en</span></div><img src="../../assets/img/cases/en/terra/home.webp" width="1200" height="750" alt="TERRA home page in English: a tiled stove that lights up as the page loads"></figure>
+          <figure class="c-shot c-shot--m"><img src="../../assets/img/cases/en/terra/home-mob.webp" width="390" height="844" alt="TERRA home page on a phone"></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec paper" id="built" aria-labelledby="built-title">
+      <div class="wrap">
+        <div class="sec__head">
+          <p class="eyebrow"><b>01</b>What exactly we built</p>
+          <h2 class="h2" id="built-title">Not a brochure. <span class="thin">A tool the buyer uses on their own.</span></h2>
+        </div>
+
+        <div class="c-block">
+          <div class="c-txt">
+            <p class="c-num">3D stove designer + AR</p>
+            <h3>The buyer builds their stove, at true size</h3>
+            <p>A step-by-step configurator: tiles, stove type, size, cornice and plinth, room. The stove is assembled in 3D from the real tile elements, 1:1.</p>
+            <ul>
+              <li>Size set in tiles per row and rows high, shown in centimetres</li>
+              <li>A 170 cm person next to the stove for scale</li>
+              <li>On a phone: place the stove in your own room through the camera</li>
+              <li>“Quote this stove” sends the exact configuration; “Save image” keeps it</li>
+            </ul>
+          </div>
+          <figure class="c-shot"><img src="../../assets/img/cases/en/terra/designer.webp" width="1200" height="750" loading="lazy" alt="3D stove designer: a tiled stove in a room with size controls and a person for scale"></figure>
+        </div>
+
+        <div class="c-block c-block--flip">
+          <div class="c-txt">
+            <p class="c-num">Catalogue</p>
+            <h3>211 items instead of a PDF price list</h3>
+            <p>Every tile is a product with a price per piece. Where there is no price yet, the site says it will be quoted.</p>
+            <ul>
+              <li>Search by name, colour or shape</li>
+              <li>Filters by collection, shape and size</li>
+              <li>Field, corner, half, arched pieces, plinths and cornices</li>
+            </ul>
+          </div>
+          <figure class="c-shot"><img src="../../assets/img/cases/en/terra/catalog.webp" width="1200" height="750" loading="lazy" alt="Catalogue with search and filters, tiles with prices per piece"></figure>
+        </div>
+
+        <div class="c-block">
+          <div class="c-txt">
+            <p class="c-num">Collection pages</p>
+            <h3>Every element shown at one scale</h3>
+            <p>Each of the 15 collections has its own page: straight and corner elements side by side, with width × height × depth, so a stove builder can count a full set.</p>
+          </div>
+          <figure class="c-shot"><img src="../../assets/img/cases/en/terra/collection.webp" width="1200" height="750" loading="lazy" alt="Hutsul tiles collection page with element sizes in centimetres"></figure>
+        </div>
+
+        <div class="c-block c-block--flip">
+          <div class="c-txt">
+            <p class="c-num">B2B: HoReCa &amp; trade</p>
+            <h3>Separate doors for hotels, restaurants and stove builders</h3>
+            <p>A HoReCa section for hotels, restaurants, saunas and resorts, and a partner programme for stove builders with trade prices and complete sets. Each has its own request type.</p>
+          </div>
+          <figure class="c-shot"><img src="../../assets/img/cases/en/terra/horeca.webp" width="1200" height="750" loading="lazy" alt="HoReCa page: a tiled restaurant stove built by TERRA"></figure>
+        </div>
+
+        <div class="c-block">
+          <div class="c-txt">
+            <p class="c-num">Request list + quote form</p>
+            <h3>The buyer arrives with a ready request</h3>
+            <p>Tiles go into a request list, like a cart without payment. The quote form asks what to quote (fireplace, stove, tiles only, partnership, venue), the preferred collection, and takes dimensions or a sketch.</p>
+          </div>
+          <figure class="c-shot"><img src="../../assets/img/cases/en/terra/quote.webp" width="1200" height="750" loading="lazy" alt="Quote form for a fireplace or stove"></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" aria-labelledby="more-title">
+      <div class="wrap">
+        <div class="sec__head">
+          <p class="eyebrow"><b>02</b>And the details</p>
+          <h2 class="h2" id="more-title">Small things <span class="thin">that make it feel premium</span></h2>
+        </div>
+        <ul class="c-more">
+          <li><b>Three languages</b><p>Full English, Ukrainian and Romanian versions with their own URLs.</p></li>
+          <li><b>Project gallery</b><p>22 built stoves and fireplaces, grouped by collection.</p></li>
+          <li><b>From clay to fire</b><p>Production and installation films from the brand’s Instagram.</p></li>
+          <li><b>Fire sound</b><p>An optional crackling-fire sound, off by default.</p></li>
+          <li><b>Privacy-first analytics</b><p>Google and Meta analytics run only after the visitor agrees.</p></li>
+          <li><b>Mobile first</b><p>Designed and checked on phones first, including the 3D designer.</p></li>
+        </ul>
+        <p class="c-note">We don’t publish sales figures for clients without their permission, so this page shows the work, not numbers.</p>
+      </div>
+    </section>
+
+    <section class="final" id="talk" aria-labelledby="talk-title">
+      <div class="wrap final__in">
+        <h2 class="h2" id="talk-title">Want this for <span class="lime-t">your brand?</span></h2>
+        <p class="lead">Send your current site. We’ll record a free 5-minute video walkthrough: what we’d change first and how it affects enquiries. No call needed.</p>
+        <div class="c-ctas" style="justify-content:center">
+          <a class="btn btn--lime btn--lg" href="mailto:bober.agency.eu@gmail.com?subject=Website%20walkthrough%20request">Ask for a walkthrough <span aria-hidden="true">→</span></a>
+          <a class="btn btn--ghost btn--lg" href="../#work">See other work</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="ftr">
+    <div class="wrap ftr__in">
+      <span>© 2026 Bober.agency · Chernivtsi, Ukraine</span>
+      <span><a href="../">Websites →</a> · <a href="mailto:bober.agency.eu@gmail.com">bober.agency.eu@gmail.com</a></span>
+    </div>
+  </footer>
+
+  <script src="../../assets/js/sites.js" defer></script>
+</body>
+</html>
